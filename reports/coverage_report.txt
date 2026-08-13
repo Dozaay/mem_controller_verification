@@ -1,0 +1,838 @@
+Coverage Report by instance with details
+
+=================================================================================
+=== Instance: /tb/iDUT
+=== Design Unit: work.mem_controller
+=================================================================================
+Branch Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                        48        48         0   100.00%
+
+================================Branch Details================================
+
+Branch Coverage for instance /tb/iDUT
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File ../rtl/controller.sv
+------------------------------------IF Branch------------------------------------
+    50                                    126648     Count coming in to IF
+    50              1                          7     
+    52              1                     126641     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    59                                    126648     Count coming in to IF
+    59              1                          7     
+    61              1                      14718     
+                                          111923     All False Count
+Branch totals: 3 hits of 3 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    69                                    135723     Count coming in to IF
+    69              1                          7     
+    71              1                       8148     
+                                          127568     All False Count
+Branch totals: 3 hits of 3 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    78                                    159189     Count coming in to IF
+    78              1                          7     
+    80              1                     159182     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    82                                    159182     Count coming in to IF
+    82              1                      61599     
+    86              1                      28814     
+    100             1                      24187     
+                                           44582     All False Count
+Branch totals: 4 hits of 4 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    88                                     28814     Count coming in to IF
+    88              1                       8148     
+    91              1                      10400     
+    94              1                      10266     
+Branch totals: 3 hits of 3 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    90                                      8148     Count coming in to IF
+    90              1                       4074     
+    90              2                       4074     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------CASE Branch------------------------------------
+    115                                   202630     Count coming in to CASE
+    119             1                      25669     
+    132             1                      49696     
+    148             1                      14720     
+    162             1                      29432     
+    172             1                      35060     
+    199             1                      48051     
+    214             1                          2     
+Branch totals: 7 hits of 7 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    120                                    25669     Count coming in to IF
+    120             1                       5948     
+    123             1                       6467     
+                                           13254     All False Count
+Branch totals: 3 hits of 3 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    133                                    49696     Count coming in to IF
+    133             1                       7307     
+                                           42389     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    139                                     7307     Count coming in to IF
+    139             1                       5084     
+    141             1                       2223     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    150                                    14720     Count coming in to IF
+    150             1                          2     
+    158             1                      14718     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    152                                        2     Count coming in to IF
+    152             1                          1     
+    154             1                          1     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    165                                    29432     Count coming in to IF
+    165             1                      16070     
+    167             1                      13362     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    174                                    35060     Count coming in to IF
+    174             1                       6516     
+    191             1                       1934     
+    193             1                      26610     
+Branch totals: 3 hits of 3 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    175                                     6516     Count coming in to IF
+    175             1                       1363     
+    181             1                       4751     
+    184             1                        402     
+Branch totals: 3 hits of 3 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    201                                    48051     Count coming in to IF
+    201             1                      12784     
+    205             1                      28748     
+    208             1                       6519     
+Branch totals: 3 hits of 3 branches = 100.00%
+
+
+Condition Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Conditions                      31        30         1    96.77%
+
+================================Condition Details================================
+
+Condition Coverage for instance /tb/iDUT --
+
+  File ../rtl/controller.sv
+----------------Focused Condition View-------------------
+Line       61 Item    1  (((ps == M2M3_C1) || (ps == M2M3_C2)) && (ns == M1_INTC1))
+Condition totals: 3 of 3 input terms covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       71 Item    1  ((req[1] && req[2]) && (ns == M2M3_C1))
+Condition totals: 3 of 3 input terms covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       82 Item    1  ((ns == M1_STATE) || (ns == M1_INTC1))
+Condition totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       86 Item    1  ((ns == M2M3_C1) && (ps != M2M3_C1))
+Condition totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       88 Item    1  (req[1] && req[2])
+Condition totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       100 Item    1  (ns == IDLE)
+Condition totals: 1 of 1 input term covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       123 Item    1  (req[1] || req[2])
+Condition totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       139 Item    1  (req[1] || req[2])
+Condition totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       152 Item    1  (req[1] || req[2])
+Condition totals: 1 of 2 input terms covered = 50.00%
+
+  Input Term   Covered  Reason for no coverage   Hint
+ -----------  --------  -----------------------  --------------
+      req[1]         Y
+      req[2]         N  '_1' not hit             Hit '_1'
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:          1  req[1]_0              ~req[2]                       
+  Row   2:          1  req[1]_1              -                             
+  Row   3:          1  req[2]_0              ~req[1]                       
+  Row   4:    ***0***  req[2]_1              ~req[1]                       
+
+----------------Focused Condition View-------------------
+Line       165 Item    1  (req[1] || req[2])
+Condition totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       174 Item    1  (done[1] || done[2])
+Condition totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       181 Item    1  ((~done[1] && req[1]) || (~done[2] && req[2]))
+Condition totals: 4 of 4 input terms covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       205 Item    1  ((~done[1] && req[1]) || (~done[2] && req[2]))
+Condition totals: 4 of 4 input terms covered = 100.00%
+
+
+FSM Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    FSM States                       6         6         0   100.00%
+    FSM Transitions                 16        16         0   100.00%
+
+================================FSM Details================================
+
+FSM Coverage for instance /tb/iDUT --
+
+FSM_ID: ps
+    Current State Object : ps
+    ----------------------
+    State Value MapInfo :
+    ---------------------
+Line          State Name               Value
+----          ----------               -----
+ 119                IDLE                   1
+ 172             M2M3_C1                  16
+ 132            M1_STATE                   2
+ 148            M1_INTC1                   4
+ 162            M1_INTC2                   8
+ 199             M2M3_C2                  32
+    Covered States :
+    ----------------
+                   State           Hit_count
+                   -----           ---------
+                    IDLE               24194          
+                 M2M3_C1               33289          
+                M1_STATE               14616          
+                M1_INTC1               14718          
+                M1_INTC2               14716          
+                 M2M3_C2               25115          
+    Covered Transitions :
+    ---------------------
+Line            Trans_ID           Hit_count          Transition          
+----            --------           ---------          ----------          
+ 125                   0                6467          IDLE -> M2M3_C1               
+ 122                   1                5945          IDLE -> M1_STATE              
+ 196                   2               25115          M2M3_C1 -> M2M3_C2            
+ 192                   3                1934          M2M3_C1 -> M1_INTC1           
+ 185                   4                 402          M2M3_C1 -> IDLE               
+ 177                   5                1363          M2M3_C1 -> M1_STATE           
+ 143                   6                2224          M1_STATE -> IDLE              
+ 140                   7                5084          M1_STATE -> M2M3_C1           
+ 159                   8               14716          M1_INTC1 -> M1_INTC2          
+ 155                   9                   1          M1_INTC1 -> IDLE              
+ 153                  10                   1          M1_INTC1 -> M2M3_C1           
+ 168                  11                3266          M1_INTC2 -> IDLE              
+ 166                  12               11450          M1_INTC2 -> M2M3_C1           
+ 209                  13                6519          M2M3_C2 -> IDLE               
+ 207                  14                5812          M2M3_C2 -> M2M3_C1            
+ 203                  15               12784          M2M3_C2 -> M1_INTC1           
+
+
+    Summary                       Bins      Hits    Misses  Coverage
+    -------                       ----      ----    ------  --------
+        FSM States                   6         6         0   100.00%
+        FSM Transitions             16        16         0   100.00%
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      38        38         0   100.00%
+
+================================Statement Details================================
+
+Statement Coverage for instance /tb/iDUT --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File ../rtl/controller.sv
+    49              1                     126648     
+    51              1                          7     
+    53              1                     126641     
+    58              1                     126648     
+    60              1                          7     
+    62              1                      14718     
+    68              1                     135723     
+    70              1                          7     
+    72              1                       8148     
+    76              1                     159189     
+    79              1                          7     
+    83              1                      61599     
+    90              1                       8148     
+    93              1                      10400     
+    96              1                      10266     
+    101             1                      24187     
+    109             1                     202630     
+    111             1                     202630     
+    112             1                     202630     
+    113             1                     202630     
+    122             1                       5948     
+    125             1                       6467     
+    140             1                       5084     
+    143             1                       2223     
+    153             1                          1     
+    155             1                          1     
+    159             1                      14718     
+    166             1                      16070     
+    168             1                      13362     
+    177             1                       1363     
+    183             1                       4751     
+    185             1                        402     
+    192             1                       1934     
+    196             1                      26610     
+    203             1                      12784     
+    207             1                      28748     
+    209             1                       6519     
+    214             1                          2     
+
+=================================================================================
+=== Instance: /tb
+=== Design Unit: work.tb
+=================================================================================
+Branch Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                         2         1         1    50.00%
+
+================================Branch Details================================
+
+Branch Coverage for instance /tb
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File ../tb/tb.sv
+------------------------------------IF Branch------------------------------------
+    57                                         1     Count coming in to IF
+    57              1                          1     
+                                         ***0***     All False Count
+Branch totals: 1 hit of 2 branches = 50.00%
+
+
+
+Covergroup Coverage:
+    Covergroups                      6        na        na   100.00%
+        Coverpoints/Crosses         10        na        na        na
+            Covergroup Bins         49        49         0   100.00%
+----------------------------------------------------------------------------------------------------------
+Covergroup                                             Metric       Goal       Bins    Status               
+                                                                                                         
+----------------------------------------------------------------------------------------------------------
+ TYPE /tb/priority_cg                                 100.00%        100          -    Covered              
+    covered/total bins:                                    20         20          -                      
+    missing/total bins:                                     0         20          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint req_cp                                 100.00%        100          -    Covered              
+        covered/total bins:                                 4          4          -                      
+        missing/total bins:                                 0          4          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint accmodule_cp                           100.00%        100          -    Covered              
+        covered/total bins:                                 3          3          -                      
+        missing/total bins:                                 0          3          -                      
+        % Hit:                                        100.00%        100          -                      
+    Cross m1_x                                        100.00%        100          -    Covered              
+        covered/total bins:                                 5          5          -                      
+        missing/total bins:                                 0          5          -                      
+        % Hit:                                        100.00%        100          -                      
+    Cross m2_x                                        100.00%        100          -    Covered              
+        covered/total bins:                                 4          4          -                      
+        missing/total bins:                                 0          4          -                      
+        % Hit:                                        100.00%        100          -                      
+    Cross m3_x                                        100.00%        100          -    Covered              
+        covered/total bins:                                 4          4          -                      
+        missing/total bins:                                 0          4          -                      
+        % Hit:                                        100.00%        100          -                      
+ Covergroup instance \/tb/id5_cg                      100.00%        100          -    Covered              
+    covered/total bins:                                    20         20          -                      
+    missing/total bins:                                     0         20          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint req_cp                                 100.00%        100          -    Covered              
+        covered/total bins:                                 4          4          -                      
+        missing/total bins:                                 0          4          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin m1_req                                       5945          1          -    Covered              
+        bin m2_req                                       1838          1          -    Covered              
+        bin m3_req                                       1778          1          -    Covered              
+        bin m2m3_req                                     2851          1          -    Covered              
+    Coverpoint accmodule_cp                           100.00%        100          -    Covered              
+        covered/total bins:                                 3          3          -                      
+        missing/total bins:                                 0          3          -                      
+        % Hit:                                        100.00%        100          -                      
+        ignore_bin none                                     0                     -    ZERO                 
+        bin m1                                           5945          1          -    Covered              
+        bin m2                                           3281          1          -    Covered              
+        bin m3                                           3186          1          -    Covered              
+    Cross m1_x                                        100.00%        100          -    Covered              
+        covered/total bins:                                 5          5          -                      
+        missing/total bins:                                 0          5          -                      
+        % Hit:                                        100.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin m1                                       5945          1          -    Covered              
+            bin <m2m3_req,m3>                            1408          1          -    Covered              
+            bin <m3_req,m3>                              1778          1          -    Covered              
+            bin <m2m3_req,m2>                            1443          1          -    Covered              
+            bin <m2_req,m2>                              1838          1          -    Covered              
+        Illegal and Ignore Bins:
+            illegal_bin m1_priority_violated                0                     -    ZERO                 
+            illegal_bin bad_m1                              0                     -    ZERO                 
+    Cross m2_x                                        100.00%        100          -    Covered              
+        covered/total bins:                                 4          4          -                      
+        missing/total bins:                                 0          4          -                      
+        % Hit:                                        100.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin m2                                       3281          1          -    Covered              
+            bin <m2m3_req,m3>                            1408          1          -    Covered              
+            bin <m3_req,m3>                              1778          1          -    Covered              
+            bin <m1_req,m1>                              5945          1          -    Covered              
+        Illegal and Ignore Bins:
+            ignore_bin m1_req_m3                            0                     -    ZERO                 
+            illegal_bin m2_lost_uncontested                 0                     -    ZERO                 
+            illegal_bin bad_m2                              0                     -    ZERO                 
+    Cross m3_x                                        100.00%        100          -    Covered              
+        covered/total bins:                                 4          4          -                      
+        missing/total bins:                                 0          4          -                      
+        % Hit:                                        100.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin m3                                       3186          1          -    Covered              
+            bin <m2m3_req,m2>                            1443          1          -    Covered              
+            bin <m2_req,m2>                              1838          1          -    Covered              
+            bin <m1_req,m1>                              5945          1          -    Covered              
+        Illegal and Ignore Bins:
+            ignore_bin m1_req_m2                            0                     -    ZERO                 
+            illegal_bin m3_lost_uncontested                 0                     -    ZERO                 
+            illegal_bin bad_m3                              0                     -    ZERO                 
+ TYPE /tb/m1_cg                                       100.00%        100          -    Covered              
+    covered/total bins:                                    14         14          -                      
+    missing/total bins:                                     0         14          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint ps_trans_cp                            100.00%        100          -    Covered              
+        covered/total bins:                                14         14          -                      
+        missing/total bins:                                 0         14          -                      
+        % Hit:                                        100.00%        100          -                      
+ Covergroup instance \/tb/id9_cg                      100.00%        100          -    Covered              
+    covered/total bins:                                    14         14          -                      
+    missing/total bins:                                     0         14          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint ps_trans_cp                            100.00%        100          -    Covered              
+        covered/total bins:                                14         14          -                      
+        missing/total bins:                                 0         14          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin m2m3c1_int                                   1934          1          -    Covered              
+        bin m2m3c2_int                                  12784          1          -    Covered              
+        bin m2m3c1_IDLE                                   402          1          -    Covered              
+        bin m2m3c2_IDLE                                  6519          1          -    Covered              
+        bin m2m3c1_m2m3c1                                5119          1          -    Covered              
+        bin m2m3c2_m2m3c1                                5812          1          -    Covered              
+        bin m1intc1_m1intc2                             14716          1          -    Covered              
+        bin m1intc1_m2m3                                    1          1          -    Covered              
+        bin m1intc1_IDLE                                    1          1          -    Covered              
+        bin m1intc2_IDLE                                 3266          1          -    Covered              
+        bin m1intc2_m2m3                                11450          1          -    Covered              
+        bin m1_m1                                       77887          1          -    Covered              
+        bin m1_IDLE                                      2224          1          -    Covered              
+        bin m1_m2m3                                      5084          1          -    Covered              
+ TYPE /tb/tie_cg                                      100.00%        100          -    Covered              
+    covered/total bins:                                     4          4          -                      
+    missing/total bins:                                     0          4          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint m2m3_tie_cp                            100.00%        100          -    Covered              
+        covered/total bins:                                 4          4          -                      
+        missing/total bins:                                 0          4          -                      
+        % Hit:                                        100.00%        100          -                      
+ Covergroup instance \/tb/id12_cg                     100.00%        100          -    Covered              
+    covered/total bins:                                     4          4          -                      
+    missing/total bins:                                     0          4          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint m2m3_tie_cp                            100.00%        100          -    Covered              
+        covered/total bins:                                 4          4          -                      
+        missing/total bins:                                 0          4          -                      
+        % Hit:                                        100.00%        100          -                      
+        illegal_bin tran_m3_m3                              0                     -    ZERO                 
+        illegal_bin tran_m2_m2                              0                     -    ZERO                 
+        bin m2_access                                    4074          1          -    Covered              
+        bin m3_access                                    4074          1          -    Covered              
+        bin alt_m2_m3                                    4074          1          -    Covered              
+        bin alt_m3_m2                                    4073          1          -    Covered              
+ TYPE /tb/mstate_cg                                   100.00%        100          -    Covered              
+    covered/total bins:                                     6          6          -                      
+    missing/total bins:                                     0          6          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint mstate_cp                              100.00%        100          -    Covered              
+        covered/total bins:                                 6          6          -                      
+        missing/total bins:                                 0          6          -                      
+        % Hit:                                        100.00%        100          -                      
+ Covergroup instance \/tb/id21_a_cg                   100.00%        100          -    Covered              
+    covered/total bins:                                     6          6          -                      
+    missing/total bins:                                     0          6          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint mstate_cp                              100.00%        100          -    Covered              
+        covered/total bins:                                 6          6          -                      
+        missing/total bins:                                 0          6          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin IDLE                                        26336          1          -    Covered              
+        bin M1_STATE                                    85195          1          -    Covered              
+        bin M1_INTC1                                    14718          1          -    Covered              
+        bin M1_INTC2                                    14716          1          -    Covered              
+        bin M2M3_C1                                     33933          1          -    Covered              
+        bin M2M3_C2                                     25115          1          -    Covered              
+ TYPE /tb/accmodule_cg                                100.00%        100          -    Covered              
+    covered/total bins:                                     3          3          -                      
+    missing/total bins:                                     0          3          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint accmodule_cp                           100.00%        100          -    Covered              
+        covered/total bins:                                 3          3          -                      
+        missing/total bins:                                 0          3          -                      
+        % Hit:                                        100.00%        100          -                      
+ Covergroup instance \/tb/id21_b_cg                   100.00%        100          -    Covered              
+    covered/total bins:                                     3          3          -                      
+    missing/total bins:                                     0          3          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint accmodule_cp                           100.00%        100          -    Covered              
+        covered/total bins:                                 3          3          -                      
+        missing/total bins:                                 0          3          -                      
+        % Hit:                                        100.00%        100          -                      
+        ignore_bin none                                 26336                     -    Occurred             
+        bin m1                                         114629          1          -    Covered              
+        bin m2                                          29630          1          -    Covered              
+        bin m3                                          29418          1          -    Covered              
+ TYPE /tb/nbinterrupts_cg                             100.00%        100          -    Covered              
+    covered/total bins:                                     2          2          -                      
+    missing/total bins:                                     0          2          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint nbinterrupts_cp                        100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+ Covergroup instance \/tb/id21_c_cg                   100.00%        100          -    Covered              
+    covered/total bins:                                     2          2          -                      
+    missing/total bins:                                     0          2          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint nbinterrupts_cp                        100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin zero                                           11          1          -    Covered              
+        bin greater_zero                               200002          1          -    Covered              
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      72        72         0   100.00%
+
+================================Statement Details================================
+
+Statement Coverage for instance /tb --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File ../tb/tb.sv
+    20              1                     400027     
+    20              2                     400026     
+    23              1                          1     
+    29              1                          1     
+    30              1                          1     
+    31              1                          1     
+    32              1                          1     
+    33              1                          1     
+    34              1                          1     
+    37              1                          1     
+    38              1                          1     
+    39              1                          1     
+    40              1                          1     
+    41              1                          1     
+    42              1                          1     
+    44              1                          1     
+    44              2                          1     
+    47              1                     100000     
+    48              1                     100000     
+    49              1                     100000     
+    50              1                     100000     
+    51              1                     100000     
+    52              1                     100000     
+    53              1                     100000     
+    54              1                     100000     
+    59              1                          1     
+    59              2                          1     
+    60              1                          1     
+    60              2                          1     
+    60              3                          1     
+    61              1                          1     
+    61              2                          1     
+    61              3                          1     
+    62              1                          1     
+    62              2                          1     
+    62              3                          1     
+    63              1                          1     
+    63              2                          1     
+    63              3                          1     
+    64              1                          1     
+    64              2                          1     
+    67              1                          1     
+    67              2                          1     
+    68              1                          1     
+    68              2                          1     
+    68              3                          1     
+    69              1                          1     
+    69              2                          1     
+    69              3                          1     
+    70              1                          1     
+    70              2                          1     
+    70              3                          1     
+    71              1                          1     
+    71              2                          1     
+    71              3                          1     
+    72              1                          1     
+    72              2                          1     
+    75              1                          1     
+    75              2                          1     
+    76              1                          1     
+    76              2                          1     
+    77              1                          1     
+    77              2                          1     
+    78              1                          1     
+    78              2                          1     
+    79              1                          1     
+    84              1                          1     
+    85              1                          1     
+  File ../tb/covergroups.svh
+    4               1                     197766     
+    5               1                     197766     
+    6               1                     197766     
+    7               1                     197766     
+
+COVERGROUP COVERAGE:
+----------------------------------------------------------------------------------------------------------
+Covergroup                                             Metric       Goal       Bins    Status               
+                                                                                                         
+----------------------------------------------------------------------------------------------------------
+ TYPE /tb/priority_cg                                 100.00%        100          -    Covered              
+    covered/total bins:                                    20         20          -                      
+    missing/total bins:                                     0         20          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint req_cp                                 100.00%        100          -    Covered              
+        covered/total bins:                                 4          4          -                      
+        missing/total bins:                                 0          4          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint accmodule_cp                           100.00%        100          -    Covered              
+        covered/total bins:                                 3          3          -                      
+        missing/total bins:                                 0          3          -                      
+        % Hit:                                        100.00%        100          -                      
+    Cross m1_x                                        100.00%        100          -    Covered              
+        covered/total bins:                                 5          5          -                      
+        missing/total bins:                                 0          5          -                      
+        % Hit:                                        100.00%        100          -                      
+    Cross m2_x                                        100.00%        100          -    Covered              
+        covered/total bins:                                 4          4          -                      
+        missing/total bins:                                 0          4          -                      
+        % Hit:                                        100.00%        100          -                      
+    Cross m3_x                                        100.00%        100          -    Covered              
+        covered/total bins:                                 4          4          -                      
+        missing/total bins:                                 0          4          -                      
+        % Hit:                                        100.00%        100          -                      
+ Covergroup instance \/tb/id5_cg                      100.00%        100          -    Covered              
+    covered/total bins:                                    20         20          -                      
+    missing/total bins:                                     0         20          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint req_cp                                 100.00%        100          -    Covered              
+        covered/total bins:                                 4          4          -                      
+        missing/total bins:                                 0          4          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin m1_req                                       5945          1          -    Covered              
+        bin m2_req                                       1838          1          -    Covered              
+        bin m3_req                                       1778          1          -    Covered              
+        bin m2m3_req                                     2851          1          -    Covered              
+    Coverpoint accmodule_cp                           100.00%        100          -    Covered              
+        covered/total bins:                                 3          3          -                      
+        missing/total bins:                                 0          3          -                      
+        % Hit:                                        100.00%        100          -                      
+        ignore_bin none                                     0                     -    ZERO                 
+        bin m1                                           5945          1          -    Covered              
+        bin m2                                           3281          1          -    Covered              
+        bin m3                                           3186          1          -    Covered              
+    Cross m1_x                                        100.00%        100          -    Covered              
+        covered/total bins:                                 5          5          -                      
+        missing/total bins:                                 0          5          -                      
+        % Hit:                                        100.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin m1                                       5945          1          -    Covered              
+            bin <m2m3_req,m3>                            1408          1          -    Covered              
+            bin <m3_req,m3>                              1778          1          -    Covered              
+            bin <m2m3_req,m2>                            1443          1          -    Covered              
+            bin <m2_req,m2>                              1838          1          -    Covered              
+        Illegal and Ignore Bins:
+            illegal_bin m1_priority_violated                0                     -    ZERO                 
+            illegal_bin bad_m1                              0                     -    ZERO                 
+    Cross m2_x                                        100.00%        100          -    Covered              
+        covered/total bins:                                 4          4          -                      
+        missing/total bins:                                 0          4          -                      
+        % Hit:                                        100.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin m2                                       3281          1          -    Covered              
+            bin <m2m3_req,m3>                            1408          1          -    Covered              
+            bin <m3_req,m3>                              1778          1          -    Covered              
+            bin <m1_req,m1>                              5945          1          -    Covered              
+        Illegal and Ignore Bins:
+            ignore_bin m1_req_m3                            0                     -    ZERO                 
+            illegal_bin m2_lost_uncontested                 0                     -    ZERO                 
+            illegal_bin bad_m2                              0                     -    ZERO                 
+    Cross m3_x                                        100.00%        100          -    Covered              
+        covered/total bins:                                 4          4          -                      
+        missing/total bins:                                 0          4          -                      
+        % Hit:                                        100.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin m3                                       3186          1          -    Covered              
+            bin <m2m3_req,m2>                            1443          1          -    Covered              
+            bin <m2_req,m2>                              1838          1          -    Covered              
+            bin <m1_req,m1>                              5945          1          -    Covered              
+        Illegal and Ignore Bins:
+            ignore_bin m1_req_m2                            0                     -    ZERO                 
+            illegal_bin m3_lost_uncontested                 0                     -    ZERO                 
+            illegal_bin bad_m3                              0                     -    ZERO                 
+ TYPE /tb/m1_cg                                       100.00%        100          -    Covered              
+    covered/total bins:                                    14         14          -                      
+    missing/total bins:                                     0         14          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint ps_trans_cp                            100.00%        100          -    Covered              
+        covered/total bins:                                14         14          -                      
+        missing/total bins:                                 0         14          -                      
+        % Hit:                                        100.00%        100          -                      
+ Covergroup instance \/tb/id9_cg                      100.00%        100          -    Covered              
+    covered/total bins:                                    14         14          -                      
+    missing/total bins:                                     0         14          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint ps_trans_cp                            100.00%        100          -    Covered              
+        covered/total bins:                                14         14          -                      
+        missing/total bins:                                 0         14          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin m2m3c1_int                                   1934          1          -    Covered              
+        bin m2m3c2_int                                  12784          1          -    Covered              
+        bin m2m3c1_IDLE                                   402          1          -    Covered              
+        bin m2m3c2_IDLE                                  6519          1          -    Covered              
+        bin m2m3c1_m2m3c1                                5119          1          -    Covered              
+        bin m2m3c2_m2m3c1                                5812          1          -    Covered              
+        bin m1intc1_m1intc2                             14716          1          -    Covered              
+        bin m1intc1_m2m3                                    1          1          -    Covered              
+        bin m1intc1_IDLE                                    1          1          -    Covered              
+        bin m1intc2_IDLE                                 3266          1          -    Covered              
+        bin m1intc2_m2m3                                11450          1          -    Covered              
+        bin m1_m1                                       77887          1          -    Covered              
+        bin m1_IDLE                                      2224          1          -    Covered              
+        bin m1_m2m3                                      5084          1          -    Covered              
+ TYPE /tb/tie_cg                                      100.00%        100          -    Covered              
+    covered/total bins:                                     4          4          -                      
+    missing/total bins:                                     0          4          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint m2m3_tie_cp                            100.00%        100          -    Covered              
+        covered/total bins:                                 4          4          -                      
+        missing/total bins:                                 0          4          -                      
+        % Hit:                                        100.00%        100          -                      
+ Covergroup instance \/tb/id12_cg                     100.00%        100          -    Covered              
+    covered/total bins:                                     4          4          -                      
+    missing/total bins:                                     0          4          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint m2m3_tie_cp                            100.00%        100          -    Covered              
+        covered/total bins:                                 4          4          -                      
+        missing/total bins:                                 0          4          -                      
+        % Hit:                                        100.00%        100          -                      
+        illegal_bin tran_m3_m3                              0                     -    ZERO                 
+        illegal_bin tran_m2_m2                              0                     -    ZERO                 
+        bin m2_access                                    4074          1          -    Covered              
+        bin m3_access                                    4074          1          -    Covered              
+        bin alt_m2_m3                                    4074          1          -    Covered              
+        bin alt_m3_m2                                    4073          1          -    Covered              
+ TYPE /tb/mstate_cg                                   100.00%        100          -    Covered              
+    covered/total bins:                                     6          6          -                      
+    missing/total bins:                                     0          6          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint mstate_cp                              100.00%        100          -    Covered              
+        covered/total bins:                                 6          6          -                      
+        missing/total bins:                                 0          6          -                      
+        % Hit:                                        100.00%        100          -                      
+ Covergroup instance \/tb/id21_a_cg                   100.00%        100          -    Covered              
+    covered/total bins:                                     6          6          -                      
+    missing/total bins:                                     0          6          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint mstate_cp                              100.00%        100          -    Covered              
+        covered/total bins:                                 6          6          -                      
+        missing/total bins:                                 0          6          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin IDLE                                        26336          1          -    Covered              
+        bin M1_STATE                                    85195          1          -    Covered              
+        bin M1_INTC1                                    14718          1          -    Covered              
+        bin M1_INTC2                                    14716          1          -    Covered              
+        bin M2M3_C1                                     33933          1          -    Covered              
+        bin M2M3_C2                                     25115          1          -    Covered              
+ TYPE /tb/accmodule_cg                                100.00%        100          -    Covered              
+    covered/total bins:                                     3          3          -                      
+    missing/total bins:                                     0          3          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint accmodule_cp                           100.00%        100          -    Covered              
+        covered/total bins:                                 3          3          -                      
+        missing/total bins:                                 0          3          -                      
+        % Hit:                                        100.00%        100          -                      
+ Covergroup instance \/tb/id21_b_cg                   100.00%        100          -    Covered              
+    covered/total bins:                                     3          3          -                      
+    missing/total bins:                                     0          3          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint accmodule_cp                           100.00%        100          -    Covered              
+        covered/total bins:                                 3          3          -                      
+        missing/total bins:                                 0          3          -                      
+        % Hit:                                        100.00%        100          -                      
+        ignore_bin none                                 26336                     -    Occurred             
+        bin m1                                         114629          1          -    Covered              
+        bin m2                                          29630          1          -    Covered              
+        bin m3                                          29418          1          -    Covered              
+ TYPE /tb/nbinterrupts_cg                             100.00%        100          -    Covered              
+    covered/total bins:                                     2          2          -                      
+    missing/total bins:                                     0          2          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint nbinterrupts_cp                        100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+ Covergroup instance \/tb/id21_c_cg                   100.00%        100          -    Covered              
+    covered/total bins:                                     2          2          -                      
+    missing/total bins:                                     0          2          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint nbinterrupts_cp                        100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin zero                                           11          1          -    Covered              
+        bin greater_zero                               200002          1          -    Covered              
+
+TOTAL COVERGROUP COVERAGE: 100.00%  COVERGROUP TYPES: 6
+
+Total Coverage By Instance (filtered view): 99.12%
+

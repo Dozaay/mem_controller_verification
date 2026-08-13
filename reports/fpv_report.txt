@@ -1,0 +1,360 @@
+
+==============================================================
+    Jasper Verification Results
+==============================================================
+    2023.12 FCS 64 bits for Linux64 3.10.0-1160.21.1.el7.x86_64
+    Host Name: flip1.engr.oregonstate.edu
+    User Name: velascod
+    Printed on: Wednesday, Aug12, 2026 06:54:01 PM PDT
+    Working Directory: /nfs/stak/users/velascod/mem_controller/mem_controller/scripts
+
+
+==============================================================
+DESIGN INFO
+==============================================================
+    Top Level Module     : mem_controller
+    Clocks               : clk
+    Resets               : reset
+    Global Stopats       :     <none>
+    Global Assumptions   :     <none>
+
+==============================================================
+SUMMARY
+==============================================================
+    Total Tasks           : 1
+    Total Properties      : 24
+          assumptions     : 4                   
+           - approved     : 0                   ( 0.0% )
+           - temporary    : 4                   ( 100.0% )
+          assertions      : 8                   
+           - proven       : 8                   ( 100.0% )
+           - marked_proven: 0                   ( 0.0% )
+           - cex          : 0                   ( 0.0% )
+           - ar_cex       : 0                   ( 0.0% )
+           - undetermined : 0                   ( 0.0% )
+           - unprocessed  : 0                   ( 0.0% )
+           - error        : 0                   ( 0.0% )
+          covers          : 12                  
+           - unreachable  : 1                   ( 8.3% )
+           - covered      : 11                  ( 91.7% )
+           - ar_covered   : 0                   ( 0.0% )
+           - undetermined : 0                   ( 0.0% )
+           - unprocessed  : 0                   ( 0.0% )
+           - error        : 0                   ( 0.0% )
+
+==============================================================
+RESULTS
+==============================================================
+
+---------------------------------------------------------------------------------------------------------------
+       Name                                                   |    Result    |  Engine  |  Bound  |  Time    
+---------------------------------------------------------------------------------------------------------------
+
+---[ <embedded> ]----------------------------------------------------------------------------------------------
+[1]   mem_controller.props_inst.a_moore                            proven          N      Infinite    0.003 s      
+[2]   mem_controller.props_inst.a_moore:precondition1              covered         Hp            1    0.080 s      
+[3]   mem_controller.props_inst.a_onehot                           proven          N      Infinite    0.060 s      
+[4]   mem_controller.props_inst.a_onehot:precondition1             covered         Hp            1    0.080 s      
+[5]   mem_controller.props_inst.a_asyncR                           proven          PRE    Infinite    0.000 s      
+[6]   mem_controller.props_inst.a_asyncR:precondition1             unreachable     PRE    Infinite    0.000 s      
+[7]   mem_controller.props_inst.as_reqm1:precondition1             covered         Hp            1    0.095 s      
+[8]   mem_controller.props_inst.as_reqm2:precondition1             covered         Hp            1    0.110 s      
+[9]   mem_controller.props_inst.as_reqm3:precondition1             covered         Hp            1    0.124 s      
+[10]  mem_controller.props_inst.a_m1int                            proven          N      Infinite    0.000 s      
+[11]  mem_controller.props_inst.a_m1int:precondition1              covered         N             3    0.000 s      
+[12]  mem_controller.props_inst.a_m1id                             proven          Hp     Infinite    0.170 s      
+[13]  mem_controller.props_inst.a_m1id:precondition1               covered         Hp            2    0.171 s      
+[14]  mem_controller.props_inst.a_m1intcc1                         proven          Hp     Infinite    0.171 s      
+[15]  mem_controller.props_inst.a_m1intcc1:precondition1           covered         Hp            3    0.214 s      
+[16]  mem_controller.props_inst.a_m2                               proven          Hp     Infinite    0.171 s      
+[17]  mem_controller.props_inst.a_m2:precondition1                 covered         Hp            2    0.185 s      
+[18]  mem_controller.props_inst.a_m3                               proven          Hp     Infinite    0.171 s      
+[19]  mem_controller.props_inst.a_m3:precondition1                 covered         Hp            2    0.199 s      
+[20]  mem_controller.props_inst.cover_p12                          covered         Hp            1    0.139 s      
+
+==============================================================
+ASSUMPTIONS
+==============================================================
+
+-------------------------------------------------------------------------------
+       Name    |  Expression  |  Location     |  Status      |  Dependencies                  
+-------------------------------------------------------------------------------
+[1]   <embedded>::mem_controller.props_inst.as_reqm1  props_inst.as_reqm1  N/A temporary      
+[2]   <embedded>::mem_controller.props_inst.as_reqm2  props_inst.as_reqm2  N/A temporary      
+[3]   <embedded>::mem_controller.props_inst.as_reqm3  props_inst.as_reqm3  N/A temporary      
+[4]   <embedded>::mem_controller.props_inst.as_reqdone_sync  props_inst.as_reqdone_sync  N/A temporary
+
+==============================================================
+DETAILED RESULTS
+==============================================================
+
+---[ <embedded> ]--------------------------------------------------------------
+[1]
+    Name       : mem_controller.props_inst.a_moore
+    Expression : props_inst.a_moore
+    Type       : assert
+    Location   : ../tb/properties.sv, 87
+
+    Result     : proven
+    Bound      : Infinite
+    Time       : 0.003 s
+    Engine     : N
+
+
+[2]
+    Name       : mem_controller.props_inst.a_moore:precondition1
+    Expression : props_inst.a_moore_precondition1
+    Type       : cover
+    Location   : ../tb/properties.sv, 87
+
+    Result     : covered
+    Bound      : 1
+    Time       : 0.080 s
+    Engine     : Hp
+
+
+[3]
+    Name       : mem_controller.props_inst.a_onehot
+    Expression : props_inst.a_onehot
+    Type       : assert
+    Location   : ../tb/properties.sv, 88
+
+    Result     : proven
+    Bound      : Infinite
+    Time       : 0.060 s
+    Engine     : N
+
+
+[4]
+    Name       : mem_controller.props_inst.a_onehot:precondition1
+    Expression : props_inst.a_onehot_precondition1
+    Type       : cover
+    Location   : ../tb/properties.sv, 88
+
+    Result     : covered
+    Bound      : 1
+    Time       : 0.080 s
+    Engine     : Hp
+
+
+[5]
+    Name       : mem_controller.props_inst.a_asyncR
+    Expression : props_inst.a_asyncR
+    Type       : assert
+    Location   : ../tb/properties.sv, 89
+
+    Result     : proven
+    Bound      : Infinite
+    Time       : 0.000 s
+    Engine     : PRE
+
+
+[6]
+    Name       : mem_controller.props_inst.a_asyncR:precondition1
+    Expression : props_inst.a_asyncR_precondition1
+    Type       : cover
+    Location   : ../tb/properties.sv, 89
+
+    Result     : unreachable
+    Bound      : Infinite
+    Time       : 0.000 s
+    Engine     : PRE
+
+
+[7]
+    Name       : mem_controller.props_inst.as_reqm1
+    Expression : props_inst.as_reqm1
+    Type       : assume
+    Location   : ../tb/properties.sv, 90
+
+    Status     : temporary
+[8]
+    Name       : mem_controller.props_inst.as_reqm1:precondition1
+    Expression : props_inst.as_reqm1_precondition1
+    Type       : cover
+    Location   : ../tb/properties.sv, 90
+
+    Result     : covered
+    Bound      : 1
+    Time       : 0.095 s
+    Engine     : Hp
+
+
+[9]
+    Name       : mem_controller.props_inst.as_reqm2
+    Expression : props_inst.as_reqm2
+    Type       : assume
+    Location   : ../tb/properties.sv, 91
+
+    Status     : temporary
+[10]
+    Name       : mem_controller.props_inst.as_reqm2:precondition1
+    Expression : props_inst.as_reqm2_precondition1
+    Type       : cover
+    Location   : ../tb/properties.sv, 91
+
+    Result     : covered
+    Bound      : 1
+    Time       : 0.110 s
+    Engine     : Hp
+
+
+[11]
+    Name       : mem_controller.props_inst.as_reqm3
+    Expression : props_inst.as_reqm3
+    Type       : assume
+    Location   : ../tb/properties.sv, 92
+
+    Status     : temporary
+[12]
+    Name       : mem_controller.props_inst.as_reqm3:precondition1
+    Expression : props_inst.as_reqm3_precondition1
+    Type       : cover
+    Location   : ../tb/properties.sv, 92
+
+    Result     : covered
+    Bound      : 1
+    Time       : 0.124 s
+    Engine     : Hp
+
+
+[13]
+    Name       : mem_controller.props_inst.a_m1int
+    Expression : props_inst.a_m1int
+    Type       : assert
+    Location   : ../tb/properties.sv, 93
+
+    Result     : proven
+    Bound      : Infinite
+    Time       : 0.000 s
+    Engine     : N
+
+
+[14]
+    Name       : mem_controller.props_inst.a_m1int:precondition1
+    Expression : props_inst.a_m1int_precondition1
+    Type       : cover
+    Location   : ../tb/properties.sv, 93
+
+    Result     : covered
+    Bound      : 3
+    Time       : 0.000 s
+    Engine     : N
+
+
+[15]
+    Name       : mem_controller.props_inst.a_m1id
+    Expression : props_inst.a_m1id
+    Type       : assert
+    Location   : ../tb/properties.sv, 94
+
+    Result     : proven
+    Bound      : Infinite
+    Time       : 0.170 s
+    Engine     : Hp
+
+
+[16]
+    Name       : mem_controller.props_inst.a_m1id:precondition1
+    Expression : props_inst.a_m1id_precondition1
+    Type       : cover
+    Location   : ../tb/properties.sv, 94
+
+    Result     : covered
+    Bound      : 2
+    Time       : 0.171 s
+    Engine     : Hp
+
+
+[17]
+    Name       : mem_controller.props_inst.a_m1intcc1
+    Expression : props_inst.a_m1intcc1
+    Type       : assert
+    Location   : ../tb/properties.sv, 95
+
+    Result     : proven
+    Bound      : Infinite
+    Time       : 0.171 s
+    Engine     : Hp
+
+
+[18]
+    Name       : mem_controller.props_inst.a_m1intcc1:precondition1
+    Expression : props_inst.a_m1intcc1_precondition1
+    Type       : cover
+    Location   : ../tb/properties.sv, 95
+
+    Result     : covered
+    Bound      : 3
+    Time       : 0.214 s
+    Engine     : Hp
+
+
+[19]
+    Name       : mem_controller.props_inst.a_m2
+    Expression : props_inst.a_m2
+    Type       : assert
+    Location   : ../tb/properties.sv, 96
+
+    Result     : proven
+    Bound      : Infinite
+    Time       : 0.171 s
+    Engine     : Hp
+
+
+[20]
+    Name       : mem_controller.props_inst.a_m2:precondition1
+    Expression : props_inst.a_m2_precondition1
+    Type       : cover
+    Location   : ../tb/properties.sv, 96
+
+    Result     : covered
+    Bound      : 2
+    Time       : 0.185 s
+    Engine     : Hp
+
+
+[21]
+    Name       : mem_controller.props_inst.a_m3
+    Expression : props_inst.a_m3
+    Type       : assert
+    Location   : ../tb/properties.sv, 97
+
+    Result     : proven
+    Bound      : Infinite
+    Time       : 0.171 s
+    Engine     : Hp
+
+
+[22]
+    Name       : mem_controller.props_inst.a_m3:precondition1
+    Expression : props_inst.a_m3_precondition1
+    Type       : cover
+    Location   : ../tb/properties.sv, 97
+
+    Result     : covered
+    Bound      : 2
+    Time       : 0.199 s
+    Engine     : Hp
+
+
+[23]
+    Name       : mem_controller.props_inst.cover_p12
+    Expression : props_inst.cover_p12
+    Type       : cover
+    Location   : ../tb/properties.sv, 98
+
+    Result     : covered
+    Bound      : 1
+    Time       : 0.139 s
+    Engine     : Hp
+
+
+[24]
+    Name       : mem_controller.props_inst.as_reqdone_sync
+    Expression : props_inst.as_reqdone_sync
+    Type       : assume
+    Location   : ../tb/properties.sv, 99
+
+    Status     : temporary
+-------------------------------------------------------------------------------
